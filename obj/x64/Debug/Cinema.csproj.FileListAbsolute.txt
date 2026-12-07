@@ -17,4 +17,3 @@ C:\Users\diana\Downloads\Cinema\Cinema\obj\x64\Debug\Cinema.csproj.CoreCompileIn
 C:\Users\diana\Downloads\Cinema\Cinema\obj\x64\Debug\Cinema.csproj.Up2Date
 C:\Users\diana\Downloads\Cinema\Cinema\obj\x64\Debug\Cinema.exe
 C:\Users\diana\Downloads\Cinema\Cinema\obj\x64\Debug\Cinema.pdb
-C:\Users\diana\Downloads\Cinema\Cinema\obj\x64\Debug\Cinema.exe.config
